@@ -1,7 +1,6 @@
 build/
 __pycache__/
 *.pyc
-*.pdf
 qa_render/
 qa_text.json
 assets/
